@@ -1,0 +1,170 @@
+{
+    "data": [
+        {
+            "name": "BEIN SPORTS 1",
+            "category": "رياضة",
+            "package_id": 1,
+            "package_name": "بين سبورت",
+            "server_id": 0,
+            "server_name": "سيرفر رئيسي",
+            "server_url": "",
+            "stream_url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=1&ext=.m3u8",
+            "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX2U-OmZOSNn4UWVxAQlLRSijBFmvdq7L0IAHf6q1mtw&s=10",
+            "drm_type": "none",
+            "drm_scheme_uuid": "",
+            "drm_license_url": "",
+            "drm_headers": [],
+            "drm_multi_session": false,
+            "drm_force_default_license_uri": false,
+            "drm_play_clear_content_without_key": false,
+            "id": 2,
+            "active": true,
+            "created_at": "2026-12-20T16:12:37+00:00",
+            "extra_servers": [
+                {
+                    "name": "سيرفر بديل 2",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=2&ext=.m3u8",
+                    "drm_type": "inherit",
+                    "drm_license_url": ""
+                },
+                {
+                    "name": "DLW 3",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=3&ext=.m3u8",
+                    "drm_type": "inherit",
+                    "drm_license_url": ""
+                },
+                {
+                    "name": "سيرفر بديل 4",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=4&ext=.m3u8",
+                    "drm_type": "inherit",
+                    "drm_license_url": ""
+                },
+                {
+                    "name": "سيرفر بديل 5",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=5&ext=.m3u8",
+                    "drm_type": "inherit",
+                    "drm_license_url": ""
+                },
+                {
+                    "name": "SD 6",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=6&ext=.m3u8",
+                    "drm_type": "inherit",
+                    "drm_license_url": ""
+                },
+                {
+                    "name": "سيرفر بديل 7",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=7&ext=.m3u8",
+                    "drm_type": "inherit",
+                    "drm_license_url": ""
+                }
+            ],
+            "servers": [
+                {
+                    "name": "سيرفر رئيسي",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=1&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                },
+                {
+                    "name": "سيرفر بديل 2",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=2&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                },
+                {
+                    "name": "DLW 3",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=3&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                },
+                {
+                    "name": "سيرفر بديل 4",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=4&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                },
+                {
+                    "name": "سيرفر بديل 5",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=5&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                },
+                {
+                    "name": "SD 6",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=6&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                },
+                {
+                    "name": "سيرفر بديل 7",
+                    "url": "https://uruk.optikl.ink/d/dramalive_channels.php?action=play&id=live_tv_beinsport1&s=7&ext=.m3u8",
+                    "drm_type": "none",
+                    "drm_scheme_uuid": "",
+                    "drm_license_url": "",
+                    "drm_headers": [],
+                    "drm_multi_session": false,
+                    "drm_force_default_license_uri": false,
+                    "drm_play_clear_content_without_key": false
+                }
+            ]
+        }
+    ],
+    "packages": [
+        {
+            "name": "بين سبورت",
+            "category": "رياضة",
+            "description": "",
+            "price": 0,
+            "id": 1,
+            "active": true,
+            "created_at": "2026-12-20T15:59:24+00:00",
+            "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX2U-OmZOSNn4UWVxAQlLRSijBFmvdq7L0IAHf6q1mtw&s=10"
+        }
+    ],
+    "settings": {
+        "banner_url": "",
+        "banner_title": "MAX PIus",
+        "banner_subtitle": "مجاني ، سهل ، سريع",
+        "maintenance_enabled": false,
+        "maintenance_title": "التطبيق تحت الصيانة",
+        "maintenance_message": "نعمل حالياً على تحسين الخدمة وإضافة قنوات جديدة. سنعود خلال وقت قصير.",
+        "maintenance_eta": "خلال ساعة",
+        "update_enabled": true,
+        "update_version_code": 1,
+        "update_version_name": "1.0",
+        "update_title": "يتوفر تحديث جديد",
+        "update_message": "تم تحسين سرعة التشغيل وإضافة ميزات جديدة لتجربة أفضل.",
+        "update_url": "https://t.me/MOSUL_UrUK",
+        "update_force": false
+    }
+}
